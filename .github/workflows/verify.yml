@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   verify:
-    uses: jsoehner/jsi-build-verify/.github/workflows/jsi-build-verify.yml@e73421afb9a5a7164eec11187a4794acde903e38 # v1.0.1
+    uses: jsoehner/jsi-build-verify/.github/workflows/jsi-build-verify.yml@05d25b3ea5f4601088352ac23771fcc91f11be4a # v1.0.3
     with:
       workflow_ref: e73421afb9a5a7164eec11187a4794acde903e38
       model: gemini-2.5-flash
