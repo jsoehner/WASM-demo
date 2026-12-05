@@ -10,7 +10,7 @@ Previously, each repository maintained inline `.github/workflows/dependabot-auto
 
 ## Decision
 
-Standardize repository dependency governance on the SHA-pinned composite GitHub Action `jsoehner/jsi-depend-manager@a7e261255c8310474f45108fbbb9994c69b5626b` (`v1.1.0`) via `.github/workflows/dependabot-governance.yml`:
+Standardize repository dependency governance on the SHA-pinned composite GitHub Action `jsoehner/jsi-depend-manager@fbdd725d29f034beb0104f56cc05cfebc5df0bc9` (`v1.2.0`) via `.github/workflows/dependabot-governance.yml` and enforce a 7-day supply-chain `cooldown` (`default-days: 7`) across all `.github/dependabot.yml` ecosystems (satisfying Semgrep CWE-829):
 
 1. Validate `.github/dependabot.yml` on pull requests (`mode: validate`).
 2. Run weekly severity-tiered Dependabot security alert checks (`mode: alert-gate`).
