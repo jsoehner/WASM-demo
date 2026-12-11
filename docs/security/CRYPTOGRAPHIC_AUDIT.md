@@ -42,7 +42,7 @@
 | `Swatinem/rust-cache` | v2.7.7 | `pkg:github/Swatinem/rust-cache@v2.7.7` | 🟡 Unassimilated (No upstream CBOM) |
 | `bumpalo` | 3.20.2 | `pkg:cargo/bumpalo@3.20.2` | 🟡 Unassimilated (No upstream CBOM) |
 | `console_error_panic_hook` | 0.1.7 | `pkg:cargo/console_error_panic_hook@0.1.7` | 🟡 Unassimilated (No upstream CBOM) |
-| `dtolnay/rust-toolchain` | 683b588c487a69d01f6c6ddf40f036ff682cc2c8 | `pkg:github/dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8` | 🟡 Unassimilated (No upstream CBOM) |
+| `dtolnay/rust-toolchain` | d915a31d3cb64096b97269d1c7dd6373c82e7d31 | `pkg:github/dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31` | 🟡 Unassimilated (No upstream CBOM) |
 | `itoa` | 1.0.18 | `pkg:cargo/itoa@1.0.18` | 🟡 Unassimilated (No upstream CBOM) |
 | `jetli/wasm-pack-action` | v0.4.0 | `pkg:github/jetli/wasm-pack-action@v0.4.0` | 🟡 Unassimilated (No upstream CBOM) |
 | `js-sys` | 0.3.94 | `pkg:cargo/js-sys@0.3.94` | 🟡 Unassimilated (No upstream CBOM) |
